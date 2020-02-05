@@ -12,4 +12,5 @@
 * Allow for other languages
 * Travis CI
 * Improve handling of capitalization edge-cases in application of corrections
+* GUI
 
