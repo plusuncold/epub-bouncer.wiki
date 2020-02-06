@@ -1,5 +1,4 @@
 # Roadmap
-* Linting - `flake8` & `black`
 * Unit testing
 * BUG - Delete temp folder
 * Make test EPUBs for testing
