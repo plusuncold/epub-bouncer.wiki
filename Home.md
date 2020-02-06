@@ -1,6 +1,6 @@
 # Roadmap
+* Linting - `flake8` & `black`
 * Requirements.txt versioned
-* Linting - flake8 & black
 * Context for correction interface
 * Unit testing
 * Delete temp folder
