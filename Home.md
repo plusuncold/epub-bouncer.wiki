@@ -7,7 +7,6 @@
 * Requirements.txt versioned
 * FEATURE - Context for correction interface
 * BUG - Encrypt back to original
-* BUG - Remove `'` from unique word list
 * FEATURE - Option to treat all uppercase words as valid (above limit and only for en-**)
 * Submit to PyPi
 * FEATURE - ePub version 3
