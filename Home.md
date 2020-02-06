@@ -1,4 +1,5 @@
 # Roadmap
+* Requirements.txt versioned
 * Context for correction interface
 * Unit testing
 * Delete temp folder
