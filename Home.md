@@ -1,6 +1,5 @@
 # Roadmap
 * Make test EPUBs for testing
-* BUG - Encrypt back to original
 * Full coverage in unit testing
 * Travis CI
 * Requirements.txt versioned
