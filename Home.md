@@ -1,6 +1,5 @@
 # Roadmap
 * Unit testing
-* BUG - Delete temp folder
 * Make test EPUBs for testing
 * Travis CI
 * Requirements.txt versioned
