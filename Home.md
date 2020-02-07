@@ -1,10 +1,10 @@
 # Roadmap
-* Unit testing
 * Make test EPUBs for testing
+* BUG - Encrypt back to original
+* Full coverage in unit testing
 * Travis CI
 * Requirements.txt versioned
 * FEATURE - Context for correction interface
-* BUG - Encrypt back to original
 * FEATURE - Option to treat all uppercase words as valid (above limit and only for en-**)
 * Submit to PyPi
 * FEATURE - ePub version 3
