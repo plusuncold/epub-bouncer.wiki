@@ -10,4 +10,5 @@
 * Improve handling of capitalization edge-cases in application of corrections
 * FEATURE - Implement a GUI (Qt?)
 * Requirements.txt versioned
+* Demote spans with no submembers 
 
